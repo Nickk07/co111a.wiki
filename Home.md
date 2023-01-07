@@ -3,7 +3,7 @@ RISC-V (pronounced "risk-five") is a free and open ISA for processors based on R
 RISC-V can be used to design processors for a variety of applications, from microcontrollers to high-performance servers and has been supported by a number of organizations, including universities, companies, and research institutions.
 
 ***
-# Understanding RISC vs CISC
+# RISC vs CISC
 RISC is a computer architecture philosophy proposed in the 1980s as an alternative to the commercial architectures offered at the time by Intel, Motorola, and pretty much everyone else. Originally dubbed as "Complex Instruction Set Computer," or CISC, this architecture relied on dense instruction sets to implement a wide variety of operations thought to be useful and necessary. However, many research teams including IBM and UC Berkeley found that compilers usually ended up using a very small subset of these complex instruction sets. This, and other findings, led to questioning the need for a larger instruction set, focusing on simplicity as a means to improve efficiency.
 
 Overall, RISC is the opposite of CISC in many ways. Usually, CISC central processing units (CPUs) have a few registers and lots of instructions, most of which have access to memory, whereas RISC CPUs have lots of registers and a very modest instruction set, with memory access restricted to a few load and store instructions.
@@ -21,7 +21,7 @@ Here is the difference between RISC and CISC
 | > Pipelining is difficult | > Pipelining is easy |
 
 ***
-# RISC-V History
+# History
 The RISC-V ISA was developed at the University of California, Berkeley, beginning in 2010. The goal of the project was to create a free and open alternative to proprietary ISAs used in many processors. The RISC-V ISA is based on established RISC principles, which are designed to make processors more efficient by reducing the number of instructions they need to execute.
 
 The first version of the RISC-V ISA was released in 2011, and it has since undergone several updates and extensions. In addition to the core ISA, RISC-V includes a number of optional extensions for tasks such as vector processing and atomic operations.
@@ -29,7 +29,7 @@ The first version of the RISC-V ISA was released in 2011, and it has since under
 Until this day RISC-V has gained significant traction in both academia and industry, and it is now supported by a number of organizations, including universities, companies, and research institutions. It is used in a variety of applications, from microcontrollers for IoT devices to high-performance processors for servers.
 
 ***
-# RISC-V Architecture
+# Architecture
 The RV12 RISC V architecture is shown below. The RV12 is highly configurable with a single-core RV32I and RV64I compliant RISC CPU which is used in embedded fields. The RV12 is also from a 32 or 64-bit CPU family depending on the industrial standard RISC-V instruction set.
 
 The RV12 simply executes a Harvard architecture for simultaneous access to instruction as well as data memory. It also includes a 6-stage pipeline which helps in optimizing overlaps in between the execution as well as memory accesses to improve efficiency. This architecture mainly includes Branch Prediction, Data Cache, Debug Unit, Instruction Cache, & optional Multiplier or Divider Units.
@@ -53,7 +53,7 @@ Here's how it works
 - The Configurable Interface is an external interface where this processor supports different external bus interfaces.
 
 ***
-# RISC-V Instruction Set
+# Instruction Set
 
 | Name | Description | Version | Status | Instruction Count |
 | --- | --- | --- | --- | --- |
@@ -77,7 +77,7 @@ RV32I has x0 register hardwired to constant 0, plus x1-x31 general purpose regis
 Correspondingly, RV64I is for 64-bit address space and RV128I is for 128-bit address space. The need for RV128I is debatable and its specification is evolving. We also have RV32E for embedded systems. RV32E has only 16 32-bit registers and makes the counters of RV32I optional.
 
 ***
-# RISC-V Standard Extensions
+# Standard Extensions
 By default, only the core ISA must be implemented presenting great opportunity for area and energy optimization. However, additional functionality is sometimes desired. RISC-V comes with a series of standard extensions that enable additional functionality beyond the core ISA such as floating point and operations and bit manipulation. Extensions can be implemented and omitted as desired. Those extensions are:
 
 | Name | Description | Version | Status | Instruction Count |
